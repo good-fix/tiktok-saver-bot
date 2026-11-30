@@ -4,6 +4,9 @@ Telegram-бот, который скачивает видео из TikTok по �
 
 > Send a TikTok link to the bot — get the video back. No watermark, no ads, no redirects.
 
+Репозиторий: https://github.com/tikatvan-max/tiktok-saver-bot
+Канал проекта: https://t.me/goodprojectfix
+
 ## Что умеет
 
 - принимает обычные и короткие ссылки (`vm.tiktok.com`, `vt.tiktok.com`);
@@ -19,7 +22,7 @@ Telegram-бот, который скачивает видео из TikTok по �
 Нужен Python 3.11+ и токен бота от [@BotFather](https://t.me/BotFather).
 
 ```bash
-git clone https://github.com/<твой-ник>/tiktok-saver-bot.git
+git clone https://github.com/tikatvan-max/tiktok-saver-bot.git
 cd tiktok-saver-bot
 
 python -m venv .venv
