@@ -16,6 +16,9 @@ tt_*/
 # logs
 *.log
 
+# runtime data (language choices)
+data/
+
 # editors
 .vscode/
 .idea/
