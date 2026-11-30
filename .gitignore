@@ -1,0 +1,22 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# env
+.env
+
+# temporary downloads
+*.mp4
+*.mp3
+tt_*/
+
+# logs
+*.log
+
+# editors
+.vscode/
+.idea/
+.DS_Store
