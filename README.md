@@ -45,6 +45,24 @@ cp .env.example .env
 docker compose up -d --build
 ```
 
+## Деплой на сервер (24/7)
+
+Чтобы бот работал при выключенном ПК, нужен внешний сервер. Бесплатный вариант —
+Oracle Cloud Always Free (Ubuntu 24.04). На сервере:
+
+```bash
+curl -sO https://raw.githubusercontent.com/good-fix/tiktok-saver-bot/main/setup.sh
+bash setup.sh
+```
+
+Скрипт поставит Docker, склонирует репо и подскажет вписать `.env`. Дальше:
+
+```bash
+sudo docker compose up -d --build
+```
+
+Контейнер поднимается сам после перезагрузки (`restart: unless-stopped`).
+
 ## Настройки
 
 Всё через `.env`:
